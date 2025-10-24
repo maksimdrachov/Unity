@@ -121,7 +121,7 @@ target_compile_options(${PROJECT_NAME}
         # GCC
         $<$<C_COMPILER_ID:GNU>:
             -Waddress
-            -Waggregate-return
+#            -Waggregate-return
             -Wformat-nonliteral
             -Wformat-security
             -Wformat
